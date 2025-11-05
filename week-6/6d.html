@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Voter Eligibility</title>
+</head>
+<body>
+
+<script>
+  // Ask voter details
+  let name = prompt("Enter your name:");
+  let age = prompt("Enter your age:");
+  age = Number(age);
+
+  // Check eligibility
+  let eligibility = (age >= 18) ? "Eligible to Vote ✅" : "Not Eligible ❌";
+
+  // Create a table dynamically
+  let table = document.createElement("table");
+  table.border = "1";
+  table.style.borderCollapse = "collapse";
+  table.style.textAlign = "center";
+  table.style.width = "50%";
+
+  // Create header row
+  let header = table.insertRow();
+  let h1 = header.insertCell(0);
+  let h2 = header.insertCell(1);
+  let h3 = header.insertCell(2);
+  h1.innerHTML = "<b>Name</b>";
+  h2.innerHTML = "<b>Age</b>";
+  h3.innerHTML = "<b>Eligibility</b>";
+
+  // Create data row
+  let row = table.insertRow();
+  row.insertCell(0).innerHTML = name;
+  row.insertCell(1).innerHTML = age;
+  row.insertCell(2).innerHTML = eligibility;
+
+  // Add table to the page
+  document.body.appendChild(table);
+</script>
+
+</body>
+</html>

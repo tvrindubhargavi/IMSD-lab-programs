@@ -1,0 +1,22 @@
+<html>
+<head>
+      <script>
+              function fib(){
+               var n=parseInt(prompt("Enter number of terms: "));
+               var p=0;
+               var q=1;
+               var next;
+               for(var i=1;i<=n;i++){
+                document.write(p+" ");
+                next=p+q;
+                p=q;
+                q=next;
+               }
+}
+       </script>
+</head>
+<body onload="fib();">
+</body>
+</html>
+                
+               

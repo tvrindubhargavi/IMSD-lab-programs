@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Array Methods Demo</title>
+</head>
+<body>
+  <h2>JavaScript Array Methods Demo</h2>
+  <script>
+    let numbers = [10, 20, 30, 40, 50];
+
+    document.write("<b>Original Array:</b> " + numbers + "<br><br>");
+
+    
+    document.write("1. Length: " + numbers.length + "<br>");
+
+    
+    numbers.push(60);
+    document.write("2. After push: " + numbers + "<br>");
+
+    
+    numbers.pop();
+    document.write("3. After pop: " + numbers + "<br>");
+
+    
+    numbers.unshift(5);
+    document.write("4. After unshift: " + numbers + "<br>");
+
+    
+    numbers.shift();
+    document.write("5. After shift: " + numbers + "<br>");
+
+    
+    document.write("6. Index of 30: " + numbers.indexOf(30) + "<br>");
+
+    
+    document.write("7. Includes 40? " + numbers.includes(40) + "<br>");
+
+    
+    numbers.sort();
+    document.write("8. Sorted: " + numbers + "<br>");
+
+    
+    numbers.reverse();
+    document.write("9. Reversed: " + numbers + "<br>");
+
+    
+    let sliced = numbers.slice(1, 3);
+    document.write("10. Slice(1,3): " + sliced + "<br>");
+
+    
+    numbers.splice(2, 1, 99);
+    document.write("11. After splice (replace index 2 with 99): " + numbers + "<br>");
+
+    
+    let moreNums = [70, 80];
+    let merged = numbers.concat(moreNums);
+    document.write("12. After concat: " + merged + "<br>");
+
+    
+    document.write("13. Joined with '-': " + numbers.join("-") + "<br>");
+
+    
+    let doubled = numbers.map(n => n * 2);
+    document.write("14. Mapped (doubled): " + doubled + "<br>");
+
+    
+    let greaterThan30 = numbers.filter(n => n > 30);
+    document.write("15. Filtered (>30): " + greaterThan30 + "<br>");
+  </script>
+</body>
+</html>

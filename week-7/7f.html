@@ -1,0 +1,36 @@
+<html>
+<body>
+  <h2>JavaScript RegExp Object Properties and Methods (8 Examples)</h2>
+  <script>
+    
+    let regex = /hello/gi;   // g = global, i = case-insensitive
+    let text = "Hello world! hello JavaScript, HELLO Regex.";
+
+    
+    document.write("1. test(): " + regex.test(text) + "<br>");
+
+    
+    let execResult = regex.exec(text);
+    document.write("2. exec(): " + execResult[0] + " at index " + execResult.index + "<br>");
+
+    
+    document.write("3. source: " + regex.source + "<br>");
+
+    
+    document.write("4. flags: " + regex.flags + "<br>");
+
+    
+    document.write("5. global: " + regex.global + "<br>");
+
+    
+    document.write("6. ignoreCase: " + regex.ignoreCase + "<br>");
+
+    
+    document.write("7. multiline: " + regex.multiline + "<br>");
+
+    
+    let matches = text.match(regex);
+    document.write("8. match(): " + matches + "<br>");
+  </script>
+</body>
+</html>

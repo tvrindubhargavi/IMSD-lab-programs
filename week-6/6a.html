@@ -1,0 +1,18 @@
+<html>
+<head>
+<script src="External.js">
+</script>
+<script>
+       function InternalJS()
+       {
+            document.write("Welcome to Internal JavaScript");
+       }
+</script>
+<script src="External.js">
+</script>
+</head>
+<body>
+<input type='button' value="Internal JS" onclick="InternalJS();"/>
+<input type='button' value="External JS" onclick="ExternalJS();"/>
+</body>
+</html>

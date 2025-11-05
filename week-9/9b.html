@@ -1,0 +1,30 @@
+<html>
+<head>
+	<script>
+                function factorial(){
+                     var p=parseInt(prompt("Enter a number: "));
+                     var fact=1;
+                     for(var i=1;i<=p;i++){
+                      fact*=i;
+                     }
+                    document.write(fact);
+               }
+                  function fib(){
+               var n=parseInt(prompt("Enter number of terms: "));
+               var p=0;
+               var q=1;
+               var next;
+               for(var i=1;i<=n;i++){
+                document.write(p+" ");
+                next=p+q;
+                p=q;
+                q=next;
+               }
+              }
+</script>
+</head>
+<body>
+    <button onclick="factorial()">Factorial of a Number</button>
+    <button onclick="fib()">Fibonacci Series</button>
+</body>
+</html>

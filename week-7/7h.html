@@ -1,0 +1,61 @@
+<html>
+<head>
+  <title>User Defined Object Example</title>
+</head>
+<body>
+  <h2>User Defined Object in JavaScript</h2>
+  <pre id="output"></pre>
+
+  <script>
+    // User-defined class (constructor)
+    class Student {
+      // Constructor (initializes properties)
+      constructor(name, age, grade) {
+        this._name = name;   // private-like convention using _
+        this._age = age;
+        this._grade = grade;
+      }
+
+      // Getter (accessor for name)
+      get name() {
+        return this._name;
+      }
+
+      // Setter (accessor for name)
+      set name(newName) {
+        if (newName.length > 0) {
+          this._name = newName;
+        }
+      }
+
+      // Method to display student details
+      display() {
+        return `Name: ${this._name}, Age: ${this._age}, Grade: ${this._grade}`;
+      }
+
+      // Method to update grade
+      updateGrade(newGrade) {
+        this._grade = newGrade;
+      }
+    }
+
+    // Create object using constructor
+    let student1 = new Student("Alice", 20, "A");
+
+    // Access property using getter
+    let output = "Student Details:\n" + student1.display();
+
+    // Update name using setter
+    student1.name = "Alice Johnson";
+
+    // Update grade using method
+    student1.updateGrade("A+");
+
+    // Display updated details
+    output += "\n\nAfter Updates:\n" + student1.display();
+
+    // Print on webpage
+    document.getElementById("output").innerText = output;
+  </script>
+</body>
+</html>
